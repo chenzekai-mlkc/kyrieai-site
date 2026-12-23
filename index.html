@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KyrieAI — ZeKai Chen</title>
+<meta name="description" content="KyrieAI is the personal project site of ZeKai Chen, a Naval Architecture undergraduate at Harbin Institute of Technology (Weihai) building ships in code: HydroLab_3D and CUDA optimization research.">
+<style>
+  :root{
+    --bg:#0b1220; --bg2:#0f1a2e; --card:#132238; --line:#22365a;
+    --text:#e8eef7; --muted:#9db2cc; --accent:#38bdf8; --accent2:#818cf8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(160deg,var(--bg) 0%,var(--bg2) 60%,#12263f 100%);color:var(--text);line-height:1.65;min-height:100vh}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px 64px}
+  header{padding:72px 0 40px;text-align:center}
+  .avatar{width:112px;height:112px;border-radius:50%;border:3px solid var(--accent);object-fit:cover}
+  h1{font-size:2.6rem;margin-top:18px;letter-spacing:.5px}
+  h1 .ai{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{color:var(--muted);font-size:1.1rem;margin-top:8px}
+  .who{margin-top:18px;font-size:1.05rem}
+  .who b{color:#fff}
+  .badges{margin-top:20px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .badge{border:1px solid var(--line);background:rgba(19,34,56,.7);padding:6px 14px;border-radius:999px;font-size:.9rem;color:var(--muted)}
+  .links{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:10px 20px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font-weight:600}
+  .btn.primary{background:linear-gradient(90deg,#0284c7,#6366f1);border:none;color:#fff}
+  .btn:hover{text-decoration:none;filter:brightness(1.15)}
+  section{margin-top:52px}
+  h2{font-size:1.5rem;margin-bottom:18px;border-left:4px solid var(--accent);padding-left:12px}
+  .card{background:rgba(19,34,56,.75);border:1px solid var(--line);border-radius:16px;padding:26px;margin-bottom:22px}
+  .card h3{font-size:1.3rem;margin-bottom:6px}
+  .card .sub{color:var(--accent);font-size:.95rem;margin-bottom:12px}
+  .card p{color:#cfdcee;margin-bottom:12px}
+  .card ul{margin:0 0 12px 20px;color:#cfdcee}
+  .stats{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0}
+  .stat{background:#0d1930;border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:140px}
+  .stat .num{font-size:1.35rem;font-weight:700;color:#fff}
+  .stat .lbl{font-size:.82rem;color:var(--muted)}
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+  .shots img{width:100%;border-radius:12px;border:1px solid var(--line)}
+  @media(max-width:640px){.shots{grid-template-columns:1fr}h1{font-size:2rem}}
+  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .tag{font-size:.8rem;background:#0d1930;border:1px solid var(--line);color:var(--muted);padding:3px 10px;border-radius:999px}
+  footer{margin-top:64px;text-align:center;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line);padding-top:28px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/349735371?v=4" alt="ZeKai Chen">
+    <h1>Kyrie<span class="ai">AI</span></h1>
+    <p class="tagline">Building ships in code.</p>
+    <p class="who">Personal project site of <b>ZeKai Chen</b> — Naval Architecture &amp; Ocean Engineering undergraduate at <b>Harbin Institute of Technology, Weihai</b> (Class of 2028).<br>船舶与海洋工程 × Web 3D × GPU 计算</p>
+    <div class="badges">
+      <span class="badge">Naval Architecture</span>
+      <span class="badge">Web 3D / Three.js</span>
+      <span class="badge">CUDA</span>
+      <span class="badge">Hydrostatics &amp; Stability</span>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/chenzekai-mlkc">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/zekai-chen-161a0b454">LinkedIn</a>
+      <a class="btn" href="https://x.com/ZEKAICHEN_mlkc">X</a>
+      <a class="btn" href="mailto:hello@kyrieai.tech">hello@kyrieai.tech</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>HydroLab_3D</h3>
+      <p class="sub">船舶静水力与大倾角稳性 3D 交互实验台 · Interactive 3D ship hydrostatics &amp; stability lab</p>
+      <p>A pure front-end 3D virtual experiment workbench for the <i>Ship Principles</i> （船舶原理） course and hydrodynamics research demos. No installation, no login — open it in a browser to do parametric hull modeling, hydrostatic numerical integration, large-angle stability solving, IMO intact-stability checks, and dynamic loading / capsizing simulation.</p>
+      <ul>
+        <li><b>4 parametric ship types</b> （工程船 / 集装箱船 / 散货船 / 科考船） with real-time Three.js viewport, X-Ray mode, and live G / B / M / GZ annotations</li>
+        <li><b>Section-integration engine</b>: 41-station slicing for hydrostatic curves, true large-angle GZ(φ) curve from 0° to 90°, and automatic IMO IS Code (2008) verification</li>
+        <li><b>Loading sandbox</b>: deck cargo, transverse cargo shift, free-surface effect, negative-GM capsizing — plus a formula teaching mode that shows each derivation with live values</li>
+      </ul>
+      <div class="shots">
+        <img src="https://raw.githubusercontent.com/chenzekai-mlkc/HydroLab_3D/main/overview-gz.jpg" alt="HydroLab main view and GZ curve">
+        <img src="https://raw.githubusercontent.com/chenzekai-mlkc/HydroLab_3D/main/heel-equilibrium.jpg" alt="Dynamic loading experiment, 7.4 degree heel">
+        <img src="https://raw.githubusercontent.com/chenzekai-mlkc/HydroLab_3D/main/hydrostatics-curves.jpg" alt="Hydrostatic curves">
+        <img src="https://raw.githubusercontent.com/chenzekai-mlkc/HydroLab_3D/main/imo-is-code.jpg" alt="IMO IS Code stability check">
+      </div>
+      <p>
+        <a class="btn primary" href="https://hydrolab-stability-skwkl3qkko2.qoder.zone">Live demo</a>
+        <a class="btn" href="https://github.com/chenzekai-mlkc/HydroLab_3D">Source on GitHub</a>
+      </p>
+      <div class="tags"><span class="tag">Three.js</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Canvas 2D</span><span class="tag">Naval Architecture</span></div>
+    </div>
+
+    <div class="card">
+      <h3>Santa 2026 — CUDA SLP Optimizer</h3>
+      <p class="sub">Register-constrained arithmetic DAG &amp; Straight-Line Program optimizer · Kaggle Santa 2026</p>
+      <p>High-performance solver and native CUDA <code>sm_89</code> research suite for the Kaggle <i>Santa 2026 — The Elf Calculator</i> problem: synthesize straight-line programs under a hard 48-register limit. Every milestone independently audited with a strict verifier — 1,000/1,000 puzzles valid, zero regressions, on a single consumer laptop (RTX 4060 Laptop, 8 GB).</p>
+      <div class="stats">
+        <div class="stat"><div class="num">−90.8%</div><div class="lbl">total ops: 1,490,379 → 137,512</div></div>
+        <div class="stat"><div class="num">1000/1000</div><div class="lbl">puzzles valid, zero regressions</div></div>
+        <div class="stat"><div class="num">38.3B/s</div><div class="lbl">native sm_89 CUDA probes</div></div>
+        <div class="stat"><div class="num">102/102</div><div class="lbl">unit tests passing</div></div>
+      </div>
+      <ul>
+        <li>Unlimited-register SSA DAG with exact 48-register min-peak compilation</li>
+        <li>Algebraic backbone recovery &amp; factor-lattice Steiner trees for structured families</li>
+        <li>Exact lossless subgraph interface compression (Track 8E)</li>
+        <li>Zero-install native Ada Lovelace CUDA C++ kernels via NVRTC</li>
+      </ul>
+      <p><a class="btn primary" href="https://github.com/chenzekai-mlkc/santa2026-cuda-slp-optimizer">Source on GitHub</a></p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">CUDA C++</span><span class="tag">GPU MITM</span><span class="tag">MIT License</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>About</h2>
+    <div class="card">
+      <p>I'm ZeKai Chen, a third-year undergraduate in Naval Architecture and Ocean Engineering at Harbin Institute of Technology (Weihai campus), expected to graduate in June 2028. I build interactive tools where marine engineering meets modern web and GPU computing — from 3D ship stability labs that run entirely in the browser, to register-constrained program synthesis pushed to billions of GPU probes per second.</p>
+      <p>我是陈泽凯，哈尔滨工业大学（威海）船舶与海洋工程专业本科生，预计 2028 年 6 月毕业。我做的是船舶工程与现代 Web / GPU 计算交叉的交互工具。</p>
+      <p>Contact: <a href="mailto:hello@kyrieai.tech">hello@kyrieai.tech</a> · <a href="https://github.com/chenzekai-mlkc">github.com/chenzekai-mlkc</a></p>
+    </div>
+  </section>
+
+  <footer>
+    KyrieAI · kyrieai.tech — personal project site of ZeKai Chen<br>
+    © 2026 ZeKai Chen
+  </footer>
+</div>
+</body>
+</html>
